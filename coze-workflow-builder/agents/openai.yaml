@@ -1,0 +1,7 @@
+interface:
+  display_name: "Coze Workflow Builder"
+  short_description: "Coze 工作流搭建请求的兼容入口"
+  default_prompt: "Use $coze-workflow-builder for my Coze workflow, but apply the generalized low-code workflow validation process first."
+
+policy:
+  allow_implicit_invocation: true

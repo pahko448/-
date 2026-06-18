@@ -1,0 +1,7 @@
+interface:
+  display_name: "Low-code Workflow Builder"
+  short_description: "先验平台规则，降低低代码工作流返工"
+  default_prompt: "Use $lowcode-workflow-builder to validate my workflow platform rules, lock requirements, produce node DSL, and guide automation delivery."
+
+policy:
+  allow_implicit_invocation: true
