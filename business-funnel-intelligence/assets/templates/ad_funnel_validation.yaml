@@ -1,0 +1,42 @@
+ad_funnel_validation:
+  ad_data_class:
+  observed_ad_angle:
+  creative_format:
+  offer_or_hook:
+  cta:
+  landing_path:
+  handoff_to_private_domain:
+  conversion_target:
+  visible_tracking_signal:
+  structural_judgment:
+  evidence_id:
+  confidence:
+  cannot_conclude:
+    - true_clicks
+    - true_spend
+    - true_cpc
+    - true_cac
+    - true_conversion_rate
+    - true_roi
+    - true_ltv
+  required_first_party_data:
+    - impressions
+    - clicks
+    - ctr
+    - cpc
+    - spend
+    - landing_page_conversion
+    - form_submit_rate
+    - add_wechat_rate
+    - valid_lead_rate
+    - sales_followup_rate
+    - close_rate
+    - average_order_value
+    - refund_rate
+    - repeat_purchase
+  minimum_test:
+    budget:
+    duration:
+    success_metric: []
+    guardrail_metric: []
+    stop_condition:

@@ -1,0 +1,5 @@
+recommended_funnel_models:
+  - model:
+    why:
+    required_evidence: []
+    unavailable_metrics: []

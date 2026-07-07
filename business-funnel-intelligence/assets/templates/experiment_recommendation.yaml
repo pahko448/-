@@ -1,0 +1,16 @@
+experiment_recommendation:
+  observation:
+  hypothesis:
+  target_user:
+  change_to_test:
+  minimum_scope:
+  success_metric:
+  guardrail_metric:
+  required_data:
+  cost_level:
+  risk_level:
+  duration:
+  rollout_condition:
+  stop_condition:
+  evidence_basis:
+  assumptions: []

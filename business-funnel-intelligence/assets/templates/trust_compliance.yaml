@@ -1,0 +1,15 @@
+trust_compliance:
+  trust_risk_level:
+  sensitive_domain:
+  required_disclosures: []
+  qualification_or_license_signal:
+  expert_verification:
+  privacy_boundary:
+  refund_or_dispute_policy:
+  user_protection:
+  claim_risk:
+  ethical_risk:
+  evidence_id:
+  confidence:
+  missing_data: []
+  cannot_prove: []

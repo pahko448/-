@@ -1,0 +1,10 @@
+business_model_patterns:
+  - pattern:
+    visible_revenue_surface:
+    price_or_value_signal:
+    payer:
+    beneficiary:
+    fulfillment_owner:
+    evidence_id:
+    confidence:
+    missing_data: []

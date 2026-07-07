@@ -1,0 +1,7 @@
+missing_data_register:
+  - metric_or_fact:
+    why_needed:
+    why_unavailable:
+    impact_on_decision:
+    possible_proxy:
+    recommended_next_step:

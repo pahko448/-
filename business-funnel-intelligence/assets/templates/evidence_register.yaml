@@ -1,0 +1,10 @@
+evidence_register:
+  - evidence_id:
+    evidence_tier:
+    source:
+    captured_at:
+    surface:
+    description:
+    file_or_url:
+    proves: []
+    cannot_prove: []

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Funnel Intelligence"
+  short_description: "Route business funnels and evidence"
+  default_prompt: "Use $business-funnel-intelligence to route this competitor or platform through business model, growth funnel, evidence boundaries, anti-copycat checks, and experiment recommendations."

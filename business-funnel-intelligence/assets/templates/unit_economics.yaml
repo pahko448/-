@@ -1,0 +1,30 @@
+unit_economics:
+  revenue_unit:
+  payer:
+  beneficiary:
+  visible_price:
+  monetization_moment:
+  variable_costs:
+    - fulfillment_cost
+    - expert_cost
+    - content_cost
+    - ai_compute_cost
+    - sales_cost
+    - refund_cost
+    - platform_fee
+  acquisition_cost_proxy:
+  ltv_proxy:
+  margin_proxy:
+  payback_risk:
+  missing_data:
+    - metric:
+      why_needed:
+      why_unavailable:
+      decision_impact:
+      possible_proxy:
+  assumptions:
+    - assumption:
+      basis:
+      confidence:
+      validation_needed:
+  decision_impact:

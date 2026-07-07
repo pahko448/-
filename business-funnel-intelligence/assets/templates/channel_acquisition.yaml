@@ -1,0 +1,12 @@
+channel_acquisition:
+  - channel_type:
+    observed_entry:
+    content_theme:
+    content_format:
+    cta:
+    landing_destination:
+    public_signal:
+    evidence_id:
+    confidence:
+    missing_data: []
+    cannot_prove: []

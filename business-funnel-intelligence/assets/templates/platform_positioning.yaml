@@ -1,0 +1,14 @@
+platform_positioning:
+  primary_category:
+  secondary_patterns: []
+  core_supply:
+  core_demand:
+  primary_user_intent:
+  monetizable_moments: []
+  trust_risk_profile:
+    high_trust_category: false
+    regulated_domain:
+    required_trust_mechanisms: []
+    compliance_risks: []
+  confidence:
+  missing_data: []

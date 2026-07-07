@@ -1,0 +1,18 @@
+project:
+  name: "{{PROJECT_NAME}}"
+  mode: "{{MODE}}"
+
+decision_scope:
+  decision_needed:
+  analysis_object:
+  object_granularity:
+  decision_type:
+  evidence_needed: []
+  evidence_available: []
+  expected_output: "{{MODE}}"
+  conclusion_boundary:
+  cannot_conclude: []
+
+selected_routers: []
+key_missing_data: []
+next_evidence_actions: []

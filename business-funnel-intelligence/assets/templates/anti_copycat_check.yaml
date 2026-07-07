@@ -1,0 +1,13 @@
+anti_copycat_check:
+  competitor_pattern:
+  observed_success_signal:
+  why_it_may_work_for_them:
+  hidden_prerequisites: []
+  our_missing_prerequisites: []
+  risks_if_copied: []
+  why_it_may_fail_for_us:
+  lower_cost_alternative:
+  decision_fit:
+  smallest_safe_test:
+  confidence:
+  missing_data: []
